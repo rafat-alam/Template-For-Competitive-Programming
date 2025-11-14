@@ -45,9 +45,10 @@ bool IS_DEBUG = false;
 
 #define debug(x) if (IS_DEBUG) { cerr << #x << " "; _print(x); cerr << endl; }
 
-// SortedList - Heap with index Feature
-// SegmentTree - For Range Queries and Range Update
+// SortedList - Heap (Bucket Sort) with index Feature. Build : O(n log n), Operation : O(sqrt n)
+// SegmentTree - For Range Queries and Range Update. Build : O(n), Operation : O(log n)
 // Trie - Inserting / Removing / Searching strings in O(len)
+// NumTheory - MillerIsPrime, IsPrime, Sieve, AllFact
 // Factorial - modpow, fac, fac_inv, combi(nCr), permu(nPr), catalan, inv
 // Templete : 
 
